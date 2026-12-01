@@ -92,7 +92,7 @@ Es una situación frecuente en rehabilitaciones largas, como una [kinesiología 
 - Continuar de forma **particular**.
 - **Espaciar las sesiones** y sostener el progreso con ejercicio en casa, cuando la evolución lo permite.
 
-Para tener una idea de cuántas sesiones puede requerir tu cuadro, mirá la guía sobre [cuántas sesiones de kinesiología se necesitan](/blog/cuantas-sesiones-de-kinesiologia/).
+Para tener una idea de cuántas sesiones puede requerir tu cuadro, mirá la guía sobre cuántas sesiones de kinesiología se necesitan.
 
 ## ¿Los tratamientos ecoguiados entran en la cobertura?
 
@@ -145,6 +145,6 @@ La orden indica el motivo de consulta, pero el plan se arma a partir de la evalu
     kinesiologia: ['traumatologica', 'postquirurgica', 'deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['ligamentarias', 'dolor-cronico-musculoesqueletico'],
-    blog: ['cuantas-sesiones-de-kinesiologia', 'kinesiologo-o-traumatologo', 'que-llevar-a-la-primera-sesion-de-kinesiologia'],
+    blog: ['kinesiologo-o-traumatologo', 'que-llevar-a-la-primera-sesion-de-kinesiologia'],
   },
 };

@@ -4,7 +4,6 @@ import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import Icon from '../../components/Icon.astro';
 import Toc from '../../components/Toc.astro';
-import Faq from '../../components/Faq.astro';
 import Related from '../../components/Related.astro';
 import Cards from '../../components/Cards.astro';
 import CtaBand from '../../components/CtaBand.astro';
@@ -33,7 +32,6 @@ const schema = [
     extra: { hasPart: services.map((s) => ({ '@id': abs(`${path}${s.slug}/#servicio`) })) },
   }),
   { '@type': 'ItemList', '@id': abs(path + '#servicios'), name: 'Servicios de kinesiología', itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`${path}${s.slug}/`), name: s.name })) },
-  S.faqPage(path, page.faqs),
 ];
 ---
 <Base title={page.title} description={page.description} schema={schema} waMessage={page.waMessage} updated={page.updated}>
@@ -46,7 +44,7 @@ const schema = [
 
   <div class="mx-auto grid max-w-[1240px] gap-10 px-5 py-14 sm:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_290px] lg:gap-16">
     <aside class="grid content-start gap-4 lg:sticky lg:top-28 lg:order-2 lg:self-start">
-      <Toc items={[...toc, { id: 'preguntas-frecuentes', text: 'Preguntas frecuentes' }]} />
+      <Toc items={toc} />
       <div class="on-dark relative hidden overflow-hidden rounded-2xl bg-navy-950 p-5 text-[0.9rem] text-white/65 lg:block">
         <div class="glow -top-20 -right-20 size-56 opacity-60" aria-hidden="true"></div>
         <strong class="relative mb-1.5 block font-display text-[1.02rem] text-white">Evaluación individual</strong>
@@ -57,11 +55,6 @@ const schema = [
     <article class="prose-site min-w-0">
       <p class="lede-answer">{answer}</p>
       <Fragment set:html={body} />
-      <section aria-labelledby="preguntas-frecuentes" class="not-prose mt-16">
-        <h2 id="preguntas-frecuentes" class="mb-6 font-display text-[1.75rem] font-semibold tracking-tight text-navy-950">Preguntas frecuentes</h2>
-        <Faq faqs={page.faqs} />
-        <a href="/preguntas-frecuentes/" class="mt-6 inline-flex items-center gap-2 font-semibold text-navy-600 no-underline hover:text-navy-950">Ver todas las preguntas frecuentes<Icon name="arrow" size={16} /></a>
-      </section>
     </article>
   </div>
 

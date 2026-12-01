@@ -168,7 +168,7 @@ Si no sabés por dónde empezar, te puede servir [kinesiólogo o traumatólogo: 
     },
     {
       q: '¿Cuántas sesiones hacen falta para volver al deporte?',
-      a: 'Depende de la lesión y del nivel al que querés volver. Una sobrecarga puede resolverse en pocas semanas y una tendinopatía puede llevar varios meses. Tenés más detalle en [cuántas sesiones de kinesiología hacen falta](/blog/cuantas-sesiones-de-kinesiologia/).',
+      a: 'Depende de la lesión y del nivel al que querés volver. Una sobrecarga puede resolverse en pocas semanas y una tendinopatía puede llevar varios meses. Tenés más detalle en cuántas sesiones de kinesiología hacen falta.',
     },
     {
       q: '¿Para qué sirve la ecografía en una lesión deportiva?',

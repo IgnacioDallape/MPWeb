@@ -133,6 +133,6 @@ Depende de cómo vayas a pagar la atención. De forma particular podés consulta
     kinesiologia: ['traumatologica', 'deportiva', 'postquirurgica', 'esguinces'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['manguito-rotador', 'fascitis-plantar', 'ligamentarias'],
-    blog: ['cuantas-sesiones-de-kinesiologia', 'obra-social-y-orden-medica-kinesiologia', 'ecografia-en-fisioterapia', 'cuando-se-recomienda-fisioterapia-invasiva'],
+    blog: ['obra-social-y-orden-medica-kinesiologia', 'ecografia-en-fisioterapia', 'cuando-se-recomienda-fisioterapia-invasiva'],
   },
 };

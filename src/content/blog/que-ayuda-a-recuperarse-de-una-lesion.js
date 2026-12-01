@@ -86,7 +86,7 @@ Para que sea sostenible:
 - Que entren en tu rutina: antes del trabajo, en el gimnasio que ya usás, en el mismo horario.
 - Revisar y ajustar el plan cuando algo no funciona, en lugar de dejarlo.
 
-Si te preguntás cuántas consultas vas a necesitar para todo esto, lo vemos en [cuántas sesiones de kinesiología hacen falta](/blog/cuantas-sesiones-de-kinesiologia/).
+Si te preguntás cuántas consultas vas a necesitar para todo esto, lo vemos en cuántas sesiones de kinesiología hacen falta.
 
 ## ¿Qué cosas tienen menos sustento?
 
@@ -133,6 +133,6 @@ Si el dolor aumenta día a día, aparece fiebre, hormigueo o pérdida de fuerza,
     kinesiologia: ['deportiva', 'traumatologica', 'postquirurgica'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['dolor-cronico-musculoesqueletico', 'desgarros-musculares', 'tendinitis'],
-    blog: ['volver-a-entrenar-despues-de-una-lesion', 'que-hacer-despues-de-una-lesion', 'cuanto-tarda-en-recuperarse-una-lesion-muscular', 'cuantas-sesiones-de-kinesiologia'],
+    blog: ['volver-a-entrenar-despues-de-una-lesion', 'que-hacer-despues-de-una-lesion', 'cuanto-tarda-en-recuperarse-una-lesion-muscular'],
   },
 };

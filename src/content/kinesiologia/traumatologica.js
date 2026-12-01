@@ -125,7 +125,7 @@ Los plazos dependen de la lesión, del tiempo de inmovilización, de tu edad y d
 | Dolor de rodilla por sobrecarga | 4 a 12 semanas |
 | Sobrecarga laboral del antebrazo | 4 a 10 semanas |
 
-La evaluación inicial permite ajustar estos rangos a tu caso. En [cuántas sesiones de kinesiología hacen falta](/blog/cuantas-sesiones-de-kinesiologia/) hay más detalle.
+La evaluación inicial permite ajustar estos rangos a tu caso. En cuántas sesiones de kinesiología hacen falta hay más detalle.
 
 ## ¿Cuándo consultar primero con un médico?
 
@@ -169,7 +169,7 @@ Si no tenés claro a quién ir primero, leé [kinesiólogo o traumatólogo](/blo
     kinesiologia: ['deportiva', 'postquirurgica', 'esguinces'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['manguito-rotador', 'epicondilitis', 'ligamentarias'],
-    blog: ['kinesiologo-o-traumatologo', 'frio-o-calor-en-una-lesion', 'cuantas-sesiones-de-kinesiologia', 'epi-para-tendinopatias'],
+    blog: ['kinesiologo-o-traumatologo', 'frio-o-calor-en-una-lesion', 'epi-para-tendinopatias'],
   },
 
   therapy: {

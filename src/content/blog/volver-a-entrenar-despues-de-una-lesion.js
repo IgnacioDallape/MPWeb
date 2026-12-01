@@ -81,7 +81,7 @@ Si corrés, por ejemplo, podés empezar alternando caminata y trote en terreno p
 | 4. Entrenamiento parcial | Integrarse al entrenamiento real | Sesiones con el grupo, sin contacto o con menos volumen | Buena respuesta al día siguiente |
 | 5. Competencia | Volver a jugar o competir | Partidos o carreras de forma escalonada | Criterios cumplidos y confianza |
 
-Los plazos de cada fase dependen de la lesión. Un esguince leve de tobillo puede recorrer estas etapas en pocas semanas, mientras que una [rehabilitación de ligamento cruzado anterior](/blog/rehabilitacion-ligamento-cruzado-anterior/) lleva varios meses. Si querés una referencia de cuánto puede llevar un plan, leé [cuántas sesiones de kinesiología suelen hacer falta](/blog/cuantas-sesiones-de-kinesiologia/).
+Los plazos de cada fase dependen de la lesión. Un esguince leve de tobillo puede recorrer estas etapas en pocas semanas, mientras que una [rehabilitación de ligamento cruzado anterior](/blog/rehabilitacion-ligamento-cruzado-anterior/) lleva varios meses. Si querés una referencia de cuánto puede llevar un plan, leé cuántas sesiones de kinesiología suelen hacer falta.
 
 ## ¿Cómo reducir el riesgo de recaída?
 
@@ -134,6 +134,6 @@ Si no hay señales de alarma y querés armar un regreso ordenado, en {{NOMBRE}} 
     kinesiologia: ['deportiva', 'esguinces', 'postquirurgica'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['desgarros-musculares', 'tendinopatia-aquiles', 'tendinopatia-rotuliana'],
-    blog: ['rehabilitacion-ligamento-cruzado-anterior', 'dolor-de-rodilla-al-correr', 'cuantas-sesiones-de-kinesiologia'],
+    blog: ['rehabilitacion-ligamento-cruzado-anterior', 'dolor-de-rodilla-al-correr'],
   },
 };

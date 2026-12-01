@@ -122,7 +122,7 @@ Como referencia orientativa, y siempre según el protocolo y la evaluación:
 | Prótesis de rodilla | 3 a 6 meses |
 | Prótesis de cadera | 2 a 4 meses |
 
-Podés ver cómo se calcula la cantidad de sesiones en [cuántas sesiones de kinesiología hacen falta](/blog/cuantas-sesiones-de-kinesiologia/).
+Podés ver cómo se calcula la cantidad de sesiones en cuántas sesiones de kinesiología hacen falta.
 
 ## ¿Cuándo consultar primero con el cirujano?
 
@@ -166,7 +166,7 @@ Comunicate con tu cirujano o con una guardia si notás:
     kinesiologia: ['deportiva', 'traumatologica', 'esguinces'],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada', 'epi-electrolisis-percutanea'],
     lesiones: ['ligamentarias', 'manguito-rotador', 'fibrosis-muscular', 'tendinopatia-rotuliana'],
-    blog: ['rehabilitacion-ligamento-cruzado-anterior', 'kinesiologo-o-traumatologo', 'cuantas-sesiones-de-kinesiologia'],
+    blog: ['rehabilitacion-ligamento-cruzado-anterior', 'kinesiologo-o-traumatologo'],
   },
 
   therapy: {

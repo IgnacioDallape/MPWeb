@@ -160,7 +160,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
     kinesiologia: ['traumatologica', 'postquirurgica'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['manguito-rotador', 'tendinitis'],
-    blog: ['ecografia-en-fisioterapia', 'epi-para-tendinopatias', 'cuantas-sesiones-de-kinesiologia'],
+    blog: ['ecografia-en-fisioterapia', 'epi-para-tendinopatias'],
   },
 
   condition: {

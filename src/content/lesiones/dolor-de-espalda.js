@@ -163,7 +163,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
     kinesiologia: ['traumatologica'],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['contractura-muscular', 'dolor-miofascial'],
-    blog: ['cuantas-sesiones-de-kinesiologia', 'frio-o-calor-en-una-lesion', 'kinesiologo-o-traumatologo'],
+    blog: ['frio-o-calor-en-una-lesion', 'kinesiologo-o-traumatologo'],
   },
 
   condition: {

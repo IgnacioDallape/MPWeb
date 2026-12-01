@@ -85,7 +85,7 @@ En la consulta es fácil olvidarse de lo que querías preguntar. Algunas ideas:
 5. ¿Cómo vamos a medir si estoy mejorando?
 6. ¿Qué señales deberían hacerme consultar antes de la próxima sesión?
 
-Para la pregunta sobre plazos, la guía [cuántas sesiones de kinesiología necesito](/blog/cuantas-sesiones-de-kinesiologia/) te da rangos orientativos por tipo de cuadro.
+Para la pregunta sobre plazos, la guía cuántas sesiones de kinesiología necesito te da rangos orientativos por tipo de cuadro.
 
 ## ¿Hay algo que convenga evitar antes de la consulta?
 
@@ -128,6 +128,6 @@ Si querés conocer los servicios disponibles, mirá [kinesiología en {{CIUDAD}}
     kinesiologia: ['traumatologica', 'postquirurgica', 'deportiva', 'esguinces'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['ligamentarias', 'desgarros-musculares', 'dolor-cronico-musculoesqueletico'],
-    blog: ['primera-sesion-fisioterapia-invasiva', 'cuantas-sesiones-de-kinesiologia', 'obra-social-y-orden-medica-kinesiologia', 'kinesiologo-o-traumatologo'],
+    blog: ['primera-sesion-fisioterapia-invasiva', 'obra-social-y-orden-medica-kinesiologia', 'kinesiologo-o-traumatologo'],
   },
 };

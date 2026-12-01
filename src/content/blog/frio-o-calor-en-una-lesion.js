@@ -142,6 +142,6 @@ Si nada de esto aparece pero la molestia no mejora en una o dos semanas, podés 
     kinesiologia: ['esguinces', 'traumatologica'],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['desgarros-musculares', 'dolor-miofascial', 'ligamentarias'],
-    blog: ['volver-a-entrenar-despues-de-una-lesion', 'kinesiologo-o-traumatologo', 'cuantas-sesiones-de-kinesiologia'],
+    blog: ['volver-a-entrenar-despues-de-una-lesion', 'kinesiologo-o-traumatologo'],
   },
 };
