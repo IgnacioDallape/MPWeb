@@ -7,7 +7,7 @@ import Faq from '../components/Faq.astro';
 import { ultrasoundHero, ultrasoundLive } from '../lib/visuals.js';
 import { picture } from '../lib/components.js';
 import { config, known, waLink, tokens } from '../lib/site.js';
-import { treatments, lesions, CATEGORIES, homePosts } from '../data/index.js';
+import { treatments, lesions, CATEGORIES } from '../data/index.js';
 import { HOME_FAQS } from '../data/faqs.js';
 import { CATEGORY_RENDER, lesionRender } from '../data/renders.js';
 import * as S from '../lib/schema.js';
@@ -244,12 +244,6 @@ const schema = [
       <div class="lg:sticky lg:top-28 lg:self-start">
         <SectionHead id="faq-home" eyebrow="Preguntas frecuentes y datos" title="Lo que más se consulta antes de empezar" lead="Respuestas claras sobre cómo es el tratamiento, qué se siente y qué esperar." />
         <a href="/preguntas-frecuentes/" class="btn btn-outline -mt-4">Ver todas las preguntas<Icon name="arrow" size={18} /></a>
-        <h3 class="mt-12 mb-4 font-display text-[0.8rem] font-semibold tracking-[0.18em] text-zinc-400 uppercase">Para profundizar</h3>
-        <ul class="grid gap-2">
-          {homePosts.map((post) => (
-            <li><a href={`/blog/${post.slug}/`} class="group flex items-start gap-3 rounded-xl p-2 text-[0.96rem] font-semibold text-navy-800 no-underline transition hover:bg-white"><Icon name="book" size={18} class="mt-1 text-navy-500" /><span>{post.h1}</span></a></li>
-          ))}
-        </ul>
       </div>
       <Faq faqs={HOME_FAQS} />
     </div>

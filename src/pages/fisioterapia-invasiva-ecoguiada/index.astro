@@ -12,7 +12,7 @@ import { markdown } from '../../lib/md.js';
 import { layersFigure } from '../../lib/visuals.js';
 import { config, waLink, formatDate, abs, tokens } from '../../lib/site.js';
 import { ctaInline } from '../../lib/components.js';
-import { pillar, treatments, bySlug } from '../../data/index.js';
+import { pillar, treatments } from '../../data/index.js';
 import * as S from '../../lib/schema.js';
 
 const path = '/fisioterapia-invasiva-ecoguiada/';
@@ -20,7 +20,6 @@ const crumbs = [{ name: 'Inicio', path: '/' }, { name: 'Fisioterapia invasiva ec
 const { html, toc } = markdown(tokens(pillar.body));
 const body = html.replace(/<p>\{\{CTA\}\}<\/p>/g, ctaInline({ waMessage: pillar.waMessage }));
 const p = config.professional;
-const posts = ['primera-sesion-fisioterapia-invasiva', 'ecografia-en-fisioterapia', 'cuando-se-recomienda-fisioterapia-invasiva'].map((s) => bySlug('blog', s));
 const schema = [
   S.breadcrumbs(crumbs),
   S.webPage({
@@ -69,6 +68,5 @@ const schema = [
   </div>
 
   <Related id="tratamientos-relacionados" title="Tratamientos de fisioterapia invasiva" cols={4} count={treatments.length}><Cards kind="tratamientos" items={treatments} /></Related>
-  <Related id="articulos-relacionados" title="Artículos recomendados" count={posts.length}><Cards kind="blog" items={posts} /></Related>
   <CtaBand waMessage={pillar.waMessage} />
 </Base>
