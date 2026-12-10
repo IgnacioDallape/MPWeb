@@ -90,7 +90,7 @@ El programa suele combinar:
 - **Trabajo de cadena cinética** en deportistas: integrar piernas y tronco en el lanzamiento o en el golpe.
 - **Readaptación del gesto** deportivo o laboral en las fases finales.
 
-Las cargas y repeticiones se definen en la consulta y se ajustan según la respuesta. Este programa es parte de la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) que hacemos en {{CIUDAD}}, y la misma base se usa cuando el hombro viene de una cirugía.
+Las cargas y repeticiones se definen en la consulta y se ajustan según la respuesta. Este programa es parte de la [kinesiología](/kinesiologia-mendoza/) que hacemos en {{CIUDAD}}, y la misma base se usa cuando el hombro viene de una cirugía.
 
 ### Tratamientos ecoguiados como complemento
 
@@ -129,7 +129,7 @@ Es importante una valoración médica si después de una **caída o un tirón** 
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'postquirurgica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['dolor-miofascial'],
     blog: ['epi-para-tendinopatias'],

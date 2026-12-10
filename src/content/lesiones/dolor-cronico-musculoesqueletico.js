@@ -138,7 +138,7 @@ Consultá a un médico si el dolor se acompaña de:
   ],
 
   related: {
-    kinesiologia: ['traumatologica'],
+    kinesiologia: [],
     tratamientos: ['neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['dolor-miofascial'],
     blog: ['neuromodulacion-percutanea-nervio-y-dolor', 'cuando-se-recomienda-fisioterapia-invasiva'],

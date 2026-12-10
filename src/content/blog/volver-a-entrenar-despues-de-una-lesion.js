@@ -131,7 +131,7 @@ Si no hay señales de alarma y querés armar un regreso ordenado, en {{NOMBRE}} 
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'esguinces', 'postquirurgica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['desgarros-musculares', 'tendinopatia-aquiles', 'tendinopatia-rotuliana'],
     blog: ['rehabilitacion-ligamento-cruzado-anterior', 'dolor-de-rodilla-al-correr'],

@@ -146,7 +146,7 @@ Si querés comparar en detalle, leé [diferencias entre EPI y punción seca](/bl
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['microelectrolisis-percutanea-mep', 'puncion-seca-ecoguiada'],
     lesiones: ['tendinopatia-aquiles', 'tendinopatia-rotuliana', 'manguito-rotador', 'epicondilitis', 'epitrocleitis', 'fascitis-plantar', 'fibrosis-muscular'],
     blog: ['como-actua-la-epi-en-el-tendon', 'epi-para-tendinopatias', 'diferencias-entre-epi-y-puncion-seca'],

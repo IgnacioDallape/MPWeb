@@ -104,7 +104,7 @@ Son movimientos suaves y encadenados de los dedos, la muñeca y el codo que busc
 
 ### Ejercicio y terapia manual
 
-Se trabaja la movilidad de la muñeca, el antebrazo, el codo y el cuello, la fuerza de la mano cuando los síntomas lo permiten y, si corresponde, terapia manual sobre las estructuras que rodean al nervio. Es parte del trabajo habitual de la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/).
+Se trabaja la movilidad de la muñeca, el antebrazo, el codo y el cuello, la fuerza de la mano cuando los síntomas lo permiten y, si corresponde, terapia manual sobre las estructuras que rodean al nervio. Es parte del trabajo habitual de la [kinesiología](/kinesiologia-mendoza/).
 
 ### Neuromodulación percutánea ecoguiada
 
@@ -162,7 +162,7 @@ En nuestro consultorio de {{LOCALIDAD}} atendemos a personas de Chacras de Coria
   ],
 
   related: {
-    kinesiologia: ['traumatologica'],
+    kinesiologia: [],
     tratamientos: ['neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['epitrocleitis', 'tendinitis', 'dolor-miofascial'],
     blog: ['neuromodulacion-percutanea-nervio-y-dolor', 'ecografia-en-fisioterapia', 'kinesiologo-o-traumatologo'],

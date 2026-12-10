@@ -48,7 +48,7 @@ Esta tabla es una orientación, no un diagnóstico. Cada causa tiene su propia p
 
 | Dónde duele y cuándo | Causa probable | Más información |
 |---|---|---|
-| Cara externa del tobillo, después de una torcedura | Esguince de tobillo | [Kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) y [lesiones ligamentarias](/lesiones/ligamentarias/) |
+| Cara externa del tobillo, después de una torcedura | Esguince de tobillo | [Lesiones ligamentarias](/lesiones/ligamentarias/) |
 | Atrás, en el tendón, unos centímetros arriba del talón | Tendinopatía de Aquiles | [Tendinopatía de Aquiles](/lesiones/tendinopatia-aquiles/) |
 | Planta del pie y talón, en los primeros pasos de la mañana | Fascitis plantar | [Fascitis plantar](/lesiones/fascitis-plantar/) |
 | Debajo del talón, con un espolón visto en la radiografía | Espolón calcáneo, casi siempre junto a la fascia | [Fascitis plantar](/lesiones/fascitis-plantar/) |
@@ -57,7 +57,7 @@ Esta tabla es una orientación, no un diagnóstico. Cada causa tiene su propia p
 
 ### Torcedura de tobillo
 
-Es una de las lesiones más comunes en el deporte y en la vida diaria. Lo típico es el pie que se va hacia adentro y duele la cara externa del tobillo, con hinchazón y a veces un moretón. La mayoría son esguinces que mejoran con protección inicial, movilidad temprana y carga progresiva. El error más frecuente es no completar la rehabilitación: el tobillo queda inestable y se vuelve a torcer. Lo desarrollamos en [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/).
+Es una de las lesiones más comunes en el deporte y en la vida diaria. Lo típico es el pie que se va hacia adentro y duele la cara externa del tobillo, con hinchazón y a veces un moretón. La mayoría son esguinces que mejoran con protección inicial, movilidad temprana y carga progresiva. El error más frecuente es no completar la rehabilitación: el tobillo queda inestable y se vuelve a torcer. Lo desarrollamos en [lesiones ligamentarias](/lesiones/ligamentarias/).
 
 ### Atrás del tobillo: tendón de Aquiles
 
@@ -157,7 +157,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['tendinopatia-aquiles', 'fascitis-plantar', 'periostitis-tibial', 'ligamentarias'],
     blog: ['tendinopatia-de-aquiles-guia-de-rehabilitacion', 'fascitis-plantar-abordaje-desde-fisioterapia', 'volver-a-entrenar-despues-de-una-lesion'],

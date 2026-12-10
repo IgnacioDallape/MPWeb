@@ -3,6 +3,11 @@
   "outputDirectory": "dist",
   "cleanUrls": false,
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/kinesiologia-mendoza/traumatologica/", "destination": "/kinesiologia-mendoza/", "permanent": true },
+    { "source": "/kinesiologia-mendoza/postquirurgica/", "destination": "/kinesiologia-mendoza/", "permanent": true },
+    { "source": "/kinesiologia-mendoza/esguinces/", "destination": "/kinesiologia-mendoza/", "permanent": true }
+  ],
   "headers": [
     { "source": "/(.*)", "headers": [
       { "key": "X-Content-Type-Options", "value": "nosniff" },

@@ -39,6 +39,14 @@ const schema = [
   S.webPage({ path: '/', title: tokens('Kinesiología y fisioterapia invasiva ecoguiada en {{CIUDAD}}'), description: S.ENTITY, abstract: S.ENTITY, updated: '2026-10-07', extra: { about: { '@id': S.ids.ORG_ID() }, mainEntity: { '@id': S.ids.ORG_ID() } } }),
   S.faqPage('/', HOME_FAQS),
 ];
+// Rótulos del corte 3D: [capa, x e y del punto (viewBox 100x75), altura del rótulo en %]
+const slabLabels = [
+  ['Piel', 59.48, 43.4, 47],
+  ['Tejido subcutáneo', 62.84, 47.9, 56.5],
+  ['Músculo', 66.14, 54.8, 66.5],
+  ['Tendón', 69.11, 62.3, 76.5],
+  ['Hueso', 71.77, 69.3, 86.5],
+];
 ---
 <Base
   title="Kinesiología y Fisioterapia Invasiva en {{CIUDAD}} | {{NOMBRE}}"
@@ -121,19 +129,23 @@ const schema = [
         <a href="/fisioterapia-invasiva-ecoguiada/" class="btn btn-outline mt-8" data-reveal>Guía completa de fisioterapia invasiva ecoguiada<Icon name="arrow" size={18} /></a>
       </div>
       <figure class="relative m-0" data-reveal>
-        <div id="slab" class="relative aspect-[4/3] cursor-grab overflow-hidden rounded-[2rem] bg-gradient-to-br from-navy-50 via-white to-zinc-100 ring-1 ring-navy-700/10 active:cursor-grabbing">
-          <div class="bg-dots-light absolute inset-0 opacity-70" aria-hidden="true"></div>
-          <img data-slab-poster src="/img/3d/slab.webp" alt="Ilustración 3D de un corte de tejido: piel, tejido subcutáneo, músculo y tendón, con la sonda ecográfica y la aguja llegando a la zona a tratar" width="900" height="675" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-contain p-4 transition-opacity duration-700" />
+        <div id="slab" class="relative aspect-[4/3] cursor-grab touch-pan-y overflow-hidden rounded-[2rem] bg-gradient-to-br from-navy-50 via-white to-zinc-100 ring-1 ring-navy-700/10 select-none active:cursor-grabbing">
+          <img data-slab-poster src="/img/3d/slab.webp" srcset="/img/3d/slab-sm.webp 480w, /img/3d/slab.webp 1200w" sizes="(min-width: 1024px) 580px, 92vw" alt="Corte longitudinal de tejido con piel, grasa subcutánea, músculo, tendón y hueso: la aguja entra junto a la sonda ecográfica y llega a la lesión del tendón" width="1200" height="900" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover transition-opacity duration-700" />
           <canvas id="slab-canvas" class="absolute inset-0 h-full w-full opacity-0 transition-opacity duration-700" aria-hidden="true"></canvas>
-          <ul class="pointer-events-none absolute top-4 left-4 grid gap-1.5 text-[0.7rem] font-semibold tracking-[0.12em] uppercase" aria-hidden="true">
-            <li class="flex items-center gap-2 text-[#b08d7c]"><span class="size-2 rounded-full bg-[#ead1c4]"></span>Piel</li>
-            <li class="flex items-center gap-2 text-[#a8925c]"><span class="size-2 rounded-full bg-[#f2dfb5]"></span>Tejido subcutáneo</li>
-            <li class="flex items-center gap-2 text-[#b25e60]"><span class="size-2 rounded-full bg-[#d4797b]"></span>Músculo</li>
-            <li class="flex items-center gap-2 text-navy-500"><span class="size-2 rounded-full bg-[#b9cbe8]"></span>Tendón</li>
+          <svg class="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 100 75" aria-hidden="true">
+            {slabLabels.map(([, x, y, ly]) => (
+              <>
+                <line data-slab-line x1={x} y1={y} x2="79.5" y2={ly * 0.75} stroke="#1b2b4b" stroke-width="0.22" />
+                <circle data-slab-dot cx={x} cy={y} r="0.75" fill="#fff" stroke="#1b2b4b" stroke-width="0.3" />
+              </>
+            ))}
+          </svg>
+          <ul class="pointer-events-none absolute inset-0 m-0 list-none p-0 font-display text-[0.62rem] leading-[1.1] font-semibold text-navy-900 sm:text-[0.8rem]" aria-hidden="true">
+            {slabLabels.map(([t, , , ly]) => <li class="absolute left-[80.5%] -translate-y-1/2" style={`top:${ly}%`}>{t}</li>)}
           </ul>
-          <span class="pointer-events-none absolute right-4 bottom-4 rounded-full bg-white/80 px-3 py-1 text-[0.72rem] font-semibold text-navy-600 ring-1 ring-navy-700/10" aria-hidden="true">Arrastrá para girar</span>
+          <span class="pointer-events-none absolute top-4 right-4 rounded-full bg-white/80 px-3 py-1 text-[0.72rem] font-semibold text-navy-600 ring-1 ring-navy-700/10" aria-hidden="true">Arrastrá para girar</span>
         </div>
-        <figcaption class="px-2 pt-3 text-[0.82rem] text-zinc-500">La sonda ecográfica permite seguir el recorrido de la aguja hasta la estructura objetivo.</figcaption>
+        <figcaption class="px-2 pt-3 text-[0.86rem] leading-snug text-zinc-500">Corte longitudinal: la aguja entra junto a la sonda y se ve en todo su recorrido, hasta la lesión del tendón.</figcaption>
       </figure>
     </div>
   </section>

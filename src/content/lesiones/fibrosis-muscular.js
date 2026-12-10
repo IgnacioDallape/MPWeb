@@ -138,7 +138,7 @@ Para conocer el resto de lesiones que se abordan en la consulta, podés ver el l
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'microelectrolisis-percutanea-mep', 'puncion-seca-ecoguiada'],
     lesiones: ['desgarros-musculares', 'dolor-miofascial'],
     blog: ['como-actua-la-epi-en-el-tendon'],

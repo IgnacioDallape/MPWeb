@@ -99,7 +99,7 @@ El ejercicio es el núcleo del tratamiento. Una progresión habitual incluye:
 4. **Fortalecimiento del hombro y la escápula,** porque un brazo proximal débil traslada más carga a la mano.
 5. **Vuelta al gesto específico:** herramientas del trabajo o golpes de raqueta.
 
-Las cargas se ajustan en cada sesión según la respuesta del codo. Es un caso típico de la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) que hacemos en {{CIUDAD}} para lesiones por sobreuso en el trabajo y el deporte.
+Las cargas se ajustan en cada sesión según la respuesta del codo. Es un caso típico de la [kinesiología](/kinesiologia-mendoza/) que hacemos en {{CIUDAD}} para lesiones por sobreuso en el trabajo y el deporte.
 
 ### Tratamientos ecoguiados cuando el caso lo pide
 
@@ -138,7 +138,7 @@ Consultá con un médico si el dolor apareció tras una caída o un golpe, si ha
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['epitrocleitis', 'dolor-miofascial'],
     blog: ['epicondilitis-sintomas-y-causas', 'epi-para-tendinopatias'],

@@ -83,7 +83,7 @@ Se trabaja la movilidad del tobillo (en especial la flexión dorsal, que suele q
 
 ### Propiocepción y control
 
-La **propiocepción** es la capacidad del cuerpo de percibir la posición de la articulación y reaccionar a tiempo. Se entrena con ejercicios de equilibrio en una pierna, superficies inestables, cambios de dirección, saltos con aterrizajes controlados y tareas con estímulos imprevistos. Es probablemente el componente más importante para prevenir recaídas. Si querés ver cómo encaramos el tobillo y la rodilla etapa por etapa, mirá la página de [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) en {{CIUDAD}}.
+La **propiocepción** es la capacidad del cuerpo de percibir la posición de la articulación y reaccionar a tiempo. Se entrena con ejercicios de equilibrio en una pierna, superficies inestables, cambios de dirección, saltos con aterrizajes controlados y tareas con estímulos imprevistos. Es probablemente el componente más importante para prevenir recaídas. Forma parte del trabajo de [kinesiología](/kinesiologia-mendoza/) que hacemos en {{CIUDAD}}.
 
 ### Tratamientos ecoguiados en casos persistentes
 
@@ -136,7 +136,7 @@ Si querés conocer cómo se integra la ecografía en todas estas decisiones, pod
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['microelectrolisis-percutanea-mep', 'epi-electrolisis-percutanea'],
     lesiones: ['tendinopatia-aquiles'],
     blog: ['ecografia-en-fisioterapia'],

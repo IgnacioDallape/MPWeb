@@ -101,7 +101,7 @@ El programa de ejercicio suele incluir:
 - **Estiramientos** de la fascia y de la pantorrilla, útiles sobre todo antes de los primeros pasos de la mañana.
 - **Trabajo de la musculatura intrínseca del pie** para mejorar el control del arco.
 
-Las plantillas o los vendajes pueden aliviar durante un tiempo en algunas personas; se indican como apoyo, no como solución única. La dosificación de cada ejercicio se adapta en la consulta. Este trabajo forma parte de la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) que ofrecemos en {{CIUDAD}}, tanto para quien pasa muchas horas de pie como para quien sale a correr.
+Las plantillas o los vendajes pueden aliviar durante un tiempo en algunas personas; se indican como apoyo, no como solución única. La dosificación de cada ejercicio se adapta en la consulta. Este trabajo forma parte de la [kinesiología](/kinesiologia-mendoza/) que ofrecemos en {{CIUDAD}}, tanto para quien pasa muchas horas de pie como para quien sale a correr.
 
 ### Tratamientos ecoguiados en casos seleccionados
 
@@ -140,7 +140,7 @@ Consultá con un médico si el dolor comenzó con un **chasquido** en la planta 
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'microelectrolisis-percutanea-mep', 'puncion-seca-ecoguiada'],
     lesiones: ['tendinopatia-aquiles', 'dolor-miofascial'],
     blog: ['fascitis-plantar-abordaje-desde-fisioterapia'],

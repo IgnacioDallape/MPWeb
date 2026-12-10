@@ -87,7 +87,7 @@ El tratamiento depende de la causa. En los cuadros de la cara externa y de la in
 | 3. Fuerza funcional | Control en apoyo de una pierna | Step up, peso muerto a una pierna, estocadas | 4 a 6 semanas |
 | 4. Vuelta a la actividad | Volver a correr, al deporte o al trabajo | Carrera progresiva, cambios de dirección, gestos específicos | Variable |
 
-En la tendinopatía del glúteo medio, algunos ajustes cotidianos ayudan mucho: dormir con una almohada entre las rodillas, no quedarte parado cargando el peso sobre una sola pierna y evitar sillas muy bajas. Este trabajo se apoya en la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) y, si hacés deporte, en la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
+En la tendinopatía del glúteo medio, algunos ajustes cotidianos ayudan mucho: dormir con una almohada entre las rodillas, no quedarte parado cargando el peso sobre una sola pierna y evitar sillas muy bajas. Este trabajo se apoya en la [kinesiología](/kinesiologia-mendoza/) y, si hacés deporte, en la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
 
 ### ¿Cuándo se suman tratamientos ecoguiados?
 
@@ -143,7 +143,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} y recibimos pacientes de Chacr
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['pubalgia', 'tendinitis', 'dolor-miofascial'],
     blog: ['ecografia-en-fisioterapia', 'volver-a-entrenar-despues-de-una-lesion', 'kinesiologo-o-traumatologo'],

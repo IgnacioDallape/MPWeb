@@ -98,7 +98,7 @@ El tratamiento depende de la causa, pero casi todos los dolores de rodilla compa
 
 Una guía práctica para casa: si el dolor durante el ejercicio se mantiene en una intensidad baja, alrededor de 3 o 4 sobre 10, y al día siguiente no está peor, la carga suele ser adecuada. Si al día siguiente la rodilla está más hinchada o dolorida, se ajusta.
 
-La educación también es parte del tratamiento: entender por qué duele, qué podés seguir haciendo y cómo ir subiendo la actividad. Este trabajo se apoya en la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) y, si hacés deporte, en la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
+La educación también es parte del tratamiento: entender por qué duele, qué podés seguir haciendo y cómo ir subiendo la actividad. Este trabajo se apoya en la [kinesiología](/kinesiologia-mendoza/) y, si hacés deporte, en la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
 
 ### ¿Cuándo se suman tratamientos ecoguiados?
 
@@ -106,7 +106,7 @@ Solo en algunos casos. En una tendinopatía rotuliana que no avanza con el ejerc
 
 ### ¿Y si te operaron la rodilla?
 
-Después de una artroscopía de menisco, una reconstrucción de ligamento cruzado o una prótesis, la rehabilitación sigue etapas pautadas con el cirujano. Lo trabajamos dentro de la [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/).
+Después de una artroscopía de menisco, una reconstrucción de ligamento cruzado o una prótesis, la rehabilitación sigue etapas pautadas con el cirujano. Lo trabajamos dentro de la [kinesiología](/kinesiologia-mendoza/).
 
 ## ¿Cuánto tarda en mejorar el dolor de rodilla?
 
@@ -159,7 +159,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} y recibimos pacientes de Chacr
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva', 'postquirurgica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['tendinopatia-rotuliana', 'ligamentarias'],
     blog: ['dolor-de-rodilla-al-correr', 'rehabilitacion-ligamento-cruzado-anterior', 'tendinopatia-rotuliana-causas-y-rehabilitacion'],

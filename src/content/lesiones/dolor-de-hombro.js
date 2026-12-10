@@ -45,7 +45,7 @@ Esta tabla es una orientación, no un diagnóstico.
 |---|---|---|
 | Cara lateral del brazo, al levantarlo entre la altura del hombro y la cabeza | Tendinopatía del manguito rotador | [Manguito rotador](/lesiones/manguito-rotador/) |
 | Cara lateral, dolor nocturno al acostarte de ese lado | Bursitis subacromial, a menudo junto al manguito | [Manguito rotador](/lesiones/manguito-rotador/) |
-| Todo el hombro, con rigidez progresiva y pérdida de rotación | Hombro congelado o capsulitis adhesiva | [Kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) |
+| Todo el hombro, con rigidez progresiva y pérdida de rotación | Hombro congelado o capsulitis adhesiva | [Kinesiología](/kinesiologia-mendoza/) |
 | Parte de arriba del hombro, sobre la clavícula, tras una caída | Lesión acromioclavicular | [Lesiones ligamentarias](/lesiones/ligamentarias/) |
 | Cara anterior, al cargar peso con el codo doblado | Tendón largo del bíceps | Ver más abajo |
 | Desde el cuello hasta el hombro, a veces con hormigueos en el brazo | Dolor de origen cervical | Consultá con un médico |
@@ -109,7 +109,7 @@ Además del ejercicio:
 - **Terapia manual** para mejorar la movilidad y aliviar los músculos de la escápula y el cuello.
 - **Revisión del cuello y la columna dorsal,** para descartar que el dolor venga de ahí.
 
-Si te dijeron que tenés una tendinitis de hombro, en la página de [tendinitis](/lesiones/tendinitis/) explicamos por qué el reposo total no suele ser la mejor idea. Si tu dolor de hombro viene después de una cirugía, el trabajo encaja en la [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/).
+Si te dijeron que tenés una tendinitis de hombro, en la página de [tendinitis](/lesiones/tendinitis/) explicamos por qué el reposo total no suele ser la mejor idea. Si tu dolor de hombro viene después de una cirugía, el trabajo encaja en la [kinesiología](/kinesiologia-mendoza/).
 
 ## ¿Cuándo se suman tratamientos ecoguiados?
 
@@ -157,7 +157,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'postquirurgica'],
+    kinesiologia: [],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['manguito-rotador', 'tendinitis'],
     blog: ['ecografia-en-fisioterapia', 'epi-para-tendinopatias'],

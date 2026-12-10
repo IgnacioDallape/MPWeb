@@ -130,7 +130,7 @@ Si el dolor aumenta día a día, aparece fiebre, hormigueo o pérdida de fuerza,
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica', 'postquirurgica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['dolor-cronico-musculoesqueletico', 'desgarros-musculares', 'tendinitis'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'que-hacer-despues-de-una-lesion', 'cuanto-tarda-en-recuperarse-una-lesion-muscular'],

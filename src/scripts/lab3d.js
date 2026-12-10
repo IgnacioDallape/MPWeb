@@ -392,12 +392,6 @@ export const SCENES = {
   },
 
   // ---- Otros
-  slab() {
-    const s = tissueSlab();
-    s.root.rotation.set(0.42, -0.62, 0);
-    s.root.position.y = 0.9;
-    return { root: s.root, cam: [0, 0.4, 9.5], look: [0, 0, 0], zoom: 1.05 };
-  },
   probe() {
     const root = new THREE.Group();
     const p = probe();
@@ -410,65 +404,6 @@ export const SCENES = {
     return { root, cam: [0.4, 0.8, 6], look: [0, 0.2, 0] };
   },
 };
-
-// ---------------------------------------------------------------- Corte de tejido en capas (escena en vivo)
-export function tissueSlab() {
-  const root = new THREE.Group();
-  const W = 4.2;
-  const D = 2.6;
-  const layers = [
-    { name: 'piel', h: 0.22, mat: M.skin() },
-    { name: 'tejido subcutáneo', h: 0.55, mat: M.fat() },
-    { name: 'músculo', h: 0.95, mat: M.muscle() },
-    { name: 'tendón', h: 0.42, mat: M.tendonDeep() },
-  ];
-  let y = 0;
-  const groups = [];
-  layers.forEach((l, i) => {
-    const g = new THREE.Group();
-    const box = new THREE.Mesh(new RoundedBoxGeometry(W, l.h, D, 4, 0.06), l.mat);
-    g.add(box);
-    // Fibras visibles en la cara frontal de músculo y tendón
-    if (l.name === 'músculo' || l.name === 'tendón') {
-      reseed(90 + i);
-      const fib = new THREE.Mesh(
-        fiberBundle({ length: W * 0.96, radius: l.h * 0.42, fibers: l.name === 'músculo' ? 28 : 22, fiberRadius: l.name === 'músculo' ? 0.045 : 0.03, twist: 0.05, bend: 0.02, squashY: 1 }),
-        l.name === 'músculo' ? M.muscle() : M.tendon()
-      );
-      fib.scale.z = 0.25;
-      fib.position.z = D / 2 + 0.02;
-      g.add(fib);
-    }
-    y -= l.h / 2;
-    g.position.y = y;
-    g.userData.baseY = y;
-    g.userData.index = i;
-    y -= l.h / 2;
-    root.add(g);
-    groups.push(g);
-  });
-  // Zona objetivo en el tendón
-  const tendonY = groups[3].userData.baseY;
-  const target = halo('#ff9a6b', 0.9, 0.85);
-  target.position.set(0.6, tendonY, D / 2 + 0.1);
-  groups[3].add(target);
-  target.position.y = 0;
-  // Sonda apoyada sobre la piel, encima de la zona objetivo; viaja con la capa de piel
-  const p = probe();
-  p.scale.setScalar(0.62);
-  p.position.set(0.6, layers[0].h / 2 + 0.004, D / 2 - 0.62);
-  p.rotation.y = Math.PI / 2;
-  groups[0].add(p);
-  // Aguja hacia la zona objetivo
-  const tip = new THREE.Vector3(0.6, tendonY, D / 2 + 0.04);
-  const nd = needle({ length: 3.2 });
-  aim(nd, tip, new THREE.Vector3(-1, 1.25, 0.35));
-  root.add(nd);
-  const tipGlow = halo('#cfe0ff', 0.6, 0.95);
-  tipGlow.position.copy(tip);
-  root.add(tipGlow);
-  return { root, layers: groups, needle: nd, tip, tipGlow, probe: p };
-}
 
 // ---------------------------------------------------------------- Renderer de estudio
 export function studio(canvas, { alpha = true, exposure = 1.05 } = {}) {

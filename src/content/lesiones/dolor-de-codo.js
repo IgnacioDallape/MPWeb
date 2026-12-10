@@ -47,9 +47,9 @@ Esta tabla es una orientación, no un diagnóstico. Cada causa tiene su propia p
 |---|---|---|
 | Cara externa, al agarrar, levantar con la palma hacia abajo o dar la mano | Epicondilitis o codo de tenista | [Epicondilitis](/lesiones/epicondilitis/) |
 | Cara interna, al apretar, cerrar el puño con fuerza o tirar | Epitrocleitis o codo de golfista | [Epitrocleitis](/lesiones/epitrocleitis/) |
-| Parte posterior, con un bulto blando sobre la punta del codo | Bursitis olecraneana | [Kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) |
+| Parte posterior, con un bulto blando sobre la punta del codo | Bursitis olecraneana | [Kinesiología](/kinesiologia-mendoza/) |
 | Cara interna con hormigueo en los dedos anular y meñique | Irritación del nervio cubital | Ver más abajo |
-| Todo el codo, con rigidez después de una caída o fractura | Secuela traumática | [Kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) |
+| Todo el codo, con rigidez después de una caída o fractura | Secuela traumática | [Kinesiología](/kinesiologia-mendoza/) |
 
 A veces el dolor del codo convive con un problema de cuello o de hombro, o se suma a molestias en la muñeca.
 
@@ -150,7 +150,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['epicondilitis', 'epitrocleitis', 'tendinitis'],
     blog: ['epicondilitis-sintomas-y-causas', 'epi-para-tendinopatias', 'ecografia-en-fisioterapia'],

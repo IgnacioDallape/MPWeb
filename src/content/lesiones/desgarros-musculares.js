@@ -154,7 +154,7 @@ Si querés entender qué tratamientos se usan en la consulta y en qué casos, la
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada', 'puncion-seca-ecoguiada'],
     lesiones: ['fibrosis-muscular', 'dolor-miofascial'],
     blog: ['ecografia-en-fisioterapia'],

@@ -142,7 +142,7 @@ Consultá de forma urgente si notaste un **golpe o chasquido en la pantorrilla**
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'microelectrolisis-percutanea-mep'],
     lesiones: ['tendinopatia-rotuliana', 'fascitis-plantar'],
     blog: ['epi-para-tendinopatias', 'tendinopatia-de-aquiles-guia-de-rehabilitacion'],

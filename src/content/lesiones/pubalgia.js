@@ -146,7 +146,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}}, con pacientes de toda el áre
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['dolor-de-cadera', 'tendinitis', 'desgarros-musculares'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'epi-para-tendinopatias', 'que-hacer-despues-de-una-lesion'],

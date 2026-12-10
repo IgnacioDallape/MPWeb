@@ -35,7 +35,7 @@ El frío (crioterapia) suele indicarse en situaciones **agudas y recientes**, so
 - Dolor después de una sesión de entrenamiento exigente en un tendón que ya venía molestando.
 - Las primeras horas o días después de una cirugía, si el equipo médico lo indica.
 
-Su efecto más claro es el **analgésico**: el frío reduce la sensibilidad de la zona durante un tiempo y eso permite apoyar, caminar o dormir mejor. Para un esguince reciente, también te puede servir la guía de [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/).
+Su efecto más claro es el **analgésico**: el frío reduce la sensibilidad de la zona durante un tiempo y eso permite apoyar, caminar o dormir mejor. Para un esguince reciente, también te puede servir la página de [lesiones ligamentarias](/lesiones/ligamentarias/).
 
 ### ¿Hace falta "desinflamar" a toda costa?
 
@@ -100,7 +100,7 @@ Salvo indicación médica, quedarse quieto varios días suele empeorar la rigide
 
 ## ¿Qué hacer después de los primeros días?
 
-Una vez que el dolor agudo baja, el foco pasa a recuperar movilidad, fuerza y confianza. Ahí es donde una evaluación de [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) puede ayudarte a saber qué estructura está involucrada y cómo progresar. Si sos deportista y querés saber cuándo retomar, leé [cuándo volver a entrenar después de una lesión](/blog/volver-a-entrenar-despues-de-una-lesion/).
+Una vez que el dolor agudo baja, el foco pasa a recuperar movilidad, fuerza y confianza. Ahí es donde una evaluación de [kinesiología](/kinesiologia-mendoza/) puede ayudarte a saber qué estructura está involucrada y cómo progresar. Si sos deportista y querés saber cuándo retomar, leé [cuándo volver a entrenar después de una lesión](/blog/volver-a-entrenar-despues-de-una-lesion/).
 
 ## ¿Cuándo consultar primero con un médico?
 
@@ -134,12 +134,12 @@ Si nada de esto aparece pero la molestia no mejora en una o dos semanas, podés 
     },
     {
       q: '¿Qué conviene después de una cirugía de rodilla u hombro?',
-      a: 'Lo que indique el equipo médico. En los primeros días suele usarse frío para el dolor y la hinchazón. Después, la [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/) guía la recuperación del movimiento y la fuerza.',
+      a: 'Lo que indique el equipo médico. En los primeros días suele usarse frío para el dolor y la hinchazón. Después, la [kinesiología](/kinesiologia-mendoza/) guía la recuperación del movimiento y la fuerza.',
     },
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'traumatologica'],
+    kinesiologia: [],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['desgarros-musculares', 'dolor-miofascial', 'ligamentarias'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'kinesiologo-o-traumatologo'],

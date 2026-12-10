@@ -29,15 +29,17 @@ for (const s of SCENES) {
     console.error('✗', s, 'no terminó de renderizar');
     continue;
   }
+  if (s === 'slab') console.log('rótulos', JSON.stringify(await page.evaluate(() => window.__labels)));
   if (failed) {
     console.error('✗', s, 'con errores');
     continue;
   }
   await page.waitForTimeout(250);
   const png = await page.locator('canvas#c').screenshot({ omitBackground: true });
-  const img = sharp(png).trim({ threshold: 1 });
+  // El corte de tejido va a cuadro completo: calza exacto debajo de la versión en vivo
+  const img = s === 'slab' ? sharp(png) : sharp(png).trim({ threshold: 1 });
   const { info } = await img.clone().png().toBuffer({ resolveWithObject: true });
-  await img.clone().resize({ width: Math.min(900, info.width), withoutEnlargement: true }).webp({ quality: 82, alphaQuality: 90 }).toFile(`public/img/3d/${s}.webp`);
+  await img.clone().resize({ width: Math.min(s === 'slab' ? 1200 : 900, info.width), withoutEnlargement: true }).webp({ quality: 82, alphaQuality: 90 }).toFile(`public/img/3d/${s}.webp`);
   await img.clone().resize({ width: 480, withoutEnlargement: true }).webp({ quality: 80, alphaQuality: 90 }).toFile(`public/img/3d/${s}-sm.webp`);
   // Vista previa: mismo render sobre fondo claro y oscuro
   const small = await img.clone().resize({ width: 560, height: 420, fit: 'inside' }).png().toBuffer();

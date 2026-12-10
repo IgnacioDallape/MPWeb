@@ -244,9 +244,6 @@ El sitio deja de posicionar solo por "fisioterapia invasiva ecoguiada" y apunta 
 | Marca + principal | kinesiología y fisioterapia invasiva Mendoza, MP Studio | navegacional / local | `/` |
 | Kinesiología local | kinesiología Mendoza, kinesiólogo en Mendoza, kinesiología Luján de Cuyo, kinesiólogo Chacras de Coria, centro de kinesiología Mendoza, fisioterapia Mendoza | local / transaccional | `/kinesiologia-mendoza/` |
 | Deportiva | kinesiología deportiva Mendoza, kinesiólogo deportivo, readaptación deportiva, lesiones deportivas | local / transaccional | `/kinesiologia-mendoza/deportiva/` |
-| Traumatológica | kinesiología traumatológica, rehabilitación de fracturas, tendinitis, dolor de hombro o rodilla | local / transaccional | `/kinesiologia-mendoza/traumatologica/` |
-| Postquirúrgica | rehabilitación postquirúrgica, kinesiología después de una operación, LCA, menisco, hombro | local / transaccional | `/kinesiologia-mendoza/postquirurgica/` |
-| Esguinces | rehabilitación esguince de tobillo, esguince de rodilla o muñeca | local / transaccional | `/kinesiologia-mendoza/esguinces/` |
 | Fisioterapia invasiva | fisioterapia / kinesiología invasiva ecoguiada (sin cambios) | informacional-comercial | `/fisioterapia-invasiva-ecoguiada/` |
 | Tratamientos y patologías | EPI, NMP-e, MEP, punción seca; 12 patologías (sin cambios) | comercial local | `/tratamientos/*`, `/lesiones/*` |
 | Sesiones | cuántas sesiones de kinesiología, cada cuánto ir al kinesiólogo | informacional | `/blog/cuantas-sesiones-de-kinesiologia/` |

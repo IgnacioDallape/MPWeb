@@ -36,7 +36,7 @@ La **kinesiología deportiva** se ocupa de las lesiones que aparecen al hacer de
 
 Que deje de doler no alcanza. Un corredor puede caminar sin molestias y no estar listo para sostener 40 minutos de trote en el Parque San Martín. Un jugador de fútbol puede trotar en línea recta y sentir el muslo en el primer cambio de dirección. Por eso el eje del trabajo es la **readaptación deportiva**: recuperar fuerza, capacidad de carga, control del movimiento y confianza en el gesto propio de tu deporte.
 
-Si la lesión no tiene relación con el deporte, o apareció por el trabajo o una caída, la página de [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) explica ese abordaje. Si te operaron, el camino arranca en la [rehabilitación postquirúrgica](/kinesiologia-mendoza/postquirurgica/), y la parte deportiva llega en las últimas etapas.
+Si la lesión no tiene relación con el deporte, o apareció por el trabajo o una caída, la página de [kinesiología](/kinesiologia-mendoza/) explica ese abordaje.
 
 ## ¿A quién está dirigida?
 
@@ -60,7 +60,7 @@ Cada deporte tiene sus lesiones típicas. Algunos ejemplos frecuentes:
 - **Crossfit y musculación:** dolor de hombro por [lesiones del manguito rotador](/lesiones/manguito-rotador/), tendinopatías de codo y sobrecargas musculares con cargas altas.
 - **Básquet y vóley:** tendinopatía rotuliana por saltos repetidos y esguinces de tobillo al caer.
 
-Los [esguinces](/kinesiologia-mendoza/esguinces/) tienen su propia página, con el detalle de la evaluación ligamentaria.
+Los esguinces están explicados en [lesiones ligamentarias](/lesiones/ligamentarias/).
 
 ## ¿Cómo es la evaluación en kinesiología deportiva?
 
@@ -181,7 +181,7 @@ Si no sabés por dónde empezar, te puede servir [kinesiólogo o traumatólogo: 
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'postquirurgica', 'esguinces'],
+    kinesiologia: [],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['desgarros-musculares', 'tendinopatia-rotuliana', 'tendinopatia-aquiles', 'fascitis-plantar'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'dolor-de-rodilla-al-correr', 'ecografia-en-fisioterapia'],

@@ -104,7 +104,7 @@ Al trabajar con intensidades tan bajas, la MEP **suele dejar menos molestia post
 - Se indican ejercicios de movilidad, deslizamiento de tejidos o fortalecimiento, según el caso.
 - Las sesiones pueden ser algo más frecuentes o numerosas que con tratamientos más intensos, siempre en función de la respuesta.
 
-En ligamentos de tobillo o rodilla con dolor persistente, la MEP se integra a la [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) que hacemos en {{CIUDAD}}, donde la fuerza y la propiocepción siguen siendo la base.
+En ligamentos de tobillo o rodilla con dolor persistente, la MEP se integra a la [kinesiología](/kinesiologia-mendoza/) que hacemos en {{CIUDAD}}, donde la fuerza y la propiocepción siguen siendo la base.
 
 Consultá si aparece enrojecimiento que se extiende, calor, secreción en el punto de punción o fiebre: son poco habituales, pero requieren valoración.
 
@@ -159,7 +159,7 @@ En algunos planes se empieza con MEP y, según la respuesta, se progresa a otro 
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'traumatologica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['fibrosis-muscular', 'fascitis-plantar', 'ligamentarias', 'tendinopatia-aquiles'],
     blog: ['fascitis-plantar-abordaje-desde-fisioterapia', 'ecografia-en-fisioterapia', 'primera-sesion-fisioterapia-invasiva'],

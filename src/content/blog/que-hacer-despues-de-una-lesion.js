@@ -44,7 +44,7 @@ Una guía práctica para los primeros días:
 - Si usás muletas porque no podés apoyar, que sea un recurso transitorio y orientado por un profesional.
 - Las inmovilizaciones rígidas (bota, yeso, cabestrillo) son decisiones médicas, no algo para improvisar.
 
-En un esguince de tobillo, por ejemplo, empezar a apoyar y caminar de forma progresiva suele dar mejores resultados que pasar una semana con el pie en alto. En la página de [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) está explicado cómo se ordena esa progresión.
+En un esguince de tobillo, por ejemplo, empezar a apoyar y caminar de forma progresiva suele dar mejores resultados que pasar una semana con el pie en alto. En la página de [lesiones ligamentarias](/lesiones/ligamentarias/) está explicado cómo se ordena esa progresión.
 
 ## ¿Hielo o calor en las primeras horas?
 
@@ -128,7 +128,7 @@ Para planificar el regreso con criterios claros, tenés la guía sobre [volver a
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'esguinces', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['desgarros-musculares', 'contractura-muscular', 'ligamentarias'],
     blog: ['frio-o-calor-en-una-lesion', 'volver-a-entrenar-despues-de-una-lesion', 'que-ayuda-a-recuperarse-de-una-lesion', 'contractura-o-desgarro'],

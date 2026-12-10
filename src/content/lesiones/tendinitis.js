@@ -74,7 +74,7 @@ Cada tendón tiene su propia historia, sus gestos que lo cargan y su forma de re
 
 ### La muñeca: tenosinovitis de De Quervain
 
-Duele en el borde de la muñeca del lado del pulgar, al levantar a un bebé, retorcer un trapo o usar mucho el celular con el pulgar. Afecta a dos tendones que pasan juntos por un túnel estrecho. Se aborda con descarga relativa, a veces una férula por un tiempo y ejercicio progresivo, dentro de la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/).
+Duele en el borde de la muñeca del lado del pulgar, al levantar a un bebé, retorcer un trapo o usar mucho el celular con el pulgar. Afecta a dos tendones que pasan juntos por un túnel estrecho. Se aborda con descarga relativa, a veces una férula por un tiempo y ejercicio progresivo, dentro de la [kinesiología](/kinesiologia-mendoza/).
 
 ### La cadera: tendinopatía glútea
 
@@ -160,7 +160,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['tendinopatia-aquiles', 'tendinopatia-rotuliana', 'manguito-rotador', 'epicondilitis'],
     blog: ['epi-para-tendinopatias', 'como-actua-la-epi-en-el-tendon', 'ecografia-en-fisioterapia'],

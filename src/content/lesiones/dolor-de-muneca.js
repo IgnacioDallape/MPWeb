@@ -50,8 +50,8 @@ Esta tabla es una orientación, no un diagnóstico.
 |---|---|---|
 | Lado del pulgar, al agarrar, alzar a un bebé o mover el pulgar | Tenosinovitis de De Quervain | Ver más abajo |
 | Hormigueo o manos dormidas en pulgar, índice y mayor, sobre todo de noche | Síndrome del túnel carpiano | [Síndrome del túnel carpiano](/lesiones/sindrome-del-tunel-carpiano/) |
-| Dolor fuerte después de una caída con la mano apoyada | Posible fractura: derivación médica primero | [Kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/) |
-| Dolor e hinchazón después de torcerte la muñeca, sin fractura | Esguince de muñeca | [Kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) |
+| Dolor fuerte después de una caída con la mano apoyada | Posible fractura: derivación médica primero | [Kinesiología](/kinesiologia-mendoza/) |
+| Dolor e hinchazón después de torcerte la muñeca, sin fractura | Esguince de muñeca | [Lesiones ligamentarias](/lesiones/ligamentarias/) |
 | Lado del meñique, al girar la muñeca o apoyarte | Fibrocartílago triangular o tendón cubital | [Lesiones ligamentarias](/lesiones/ligamentarias/) |
 | Dorso, al apoyar la mano con la muñeca extendida | Sobrecarga en el gimnasio o en el trabajo | Evaluación clínica y ecográfica |
 
@@ -67,11 +67,11 @@ Cuando se duermen el pulgar, el índice y el mayor, sobre todo de noche o al man
 
 ### Después de una caída
 
-Caer con la mano extendida, por ejemplo en bici en la montaña, en la cancha o en una vereda, puede fracturar el radio o el **escafoides**, un hueso chico que a veces no se ve en la primera radiografía. Si hay dolor fuerte, hinchazón o duele al presionar la base del pulgar, el primer paso es el médico y la imagen. Una vez descartada o tratada la fractura, la rehabilitación continúa en la [kinesiología traumatológica](/kinesiologia-mendoza/traumatologica/).
+Caer con la mano extendida, por ejemplo en bici en la montaña, en la cancha o en una vereda, puede fracturar el radio o el **escafoides**, un hueso chico que a veces no se ve en la primera radiografía. Si hay dolor fuerte, hinchazón o duele al presionar la base del pulgar, el primer paso es el médico y la imagen. Una vez descartada o tratada la fractura, la rehabilitación continúa en la [kinesiología](/kinesiologia-mendoza/).
 
 ### Esguince de muñeca
 
-Si la radiografía descarta fractura, el dolor puede deberse a un esguince de los ligamentos del carpo. Se trabaja como otros esguinces, con protección inicial y carga progresiva. Te contamos el abordaje en [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/).
+Si la radiografía descarta fractura, el dolor puede deberse a un esguince de los ligamentos del carpo. Se trabaja como otros esguinces, con protección inicial y carga progresiva. Te contamos el abordaje en [lesiones ligamentarias](/lesiones/ligamentarias/).
 
 ### Mouse, celular y gimnasio
 
@@ -147,7 +147,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}} a pacientes de Chacras de Cori
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'esguinces', 'postquirurgica'],
+    kinesiologia: [],
     tratamientos: ['neuromodulacion-percutanea-ecoguiada', 'epi-electrolisis-percutanea'],
     lesiones: ['sindrome-del-tunel-carpiano', 'tendinitis', 'ligamentarias', 'dolor-de-codo'],
     blog: ['ecografia-en-fisioterapia', 'que-hacer-despues-de-una-lesion', 'frio-o-calor-en-una-lesion'],

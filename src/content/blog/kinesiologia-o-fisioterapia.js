@@ -92,7 +92,7 @@ Lo mismo que esperarías de un buen fisioterapeuta en tu país de origen. Alguno
 - Abordar tendinopatías en corredores, ciclistas de montaña o jugadores de pádel.
 - Guiar la vuelta al deporte con criterios de fuerza y función.
 
-Podés ver todos los servicios en [kinesiología en {{CIUDAD}}](/kinesiologia-mendoza/), por ejemplo la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/) o la [traumatológica](/kinesiologia-mendoza/traumatologica/).
+Podés ver todos los servicios en [kinesiología en {{CIUDAD}}](/kinesiologia-mendoza/), por ejemplo la [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
 
 ## ¿Qué conviene saber si venís de otro país?
 
@@ -128,7 +128,7 @@ En {{NOMBRE}} atendemos en {{LOCALIDAD}} y recibimos pacientes de Chacras de Cor
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica', 'postquirurgica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada', 'microelectrolisis-percutanea-mep'],
     lesiones: ['tendinopatia-aquiles', 'dolor-miofascial', 'ligamentarias'],
     blog: ['ecografia-en-fisioterapia', 'kinesiologo-o-traumatologo', 'que-llevar-a-la-primera-sesion-de-kinesiologia', 'puncion-seca-con-ecografia-que-cambia'],

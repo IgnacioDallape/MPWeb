@@ -154,7 +154,7 @@ Atendemos en nuestro consultorio de {{LOCALIDAD}}, con corredores de toda el ár
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['puncion-seca-ecoguiada', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['tendinitis', 'fascitis-plantar', 'tendinopatia-aquiles', 'dolor-de-rodilla'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'dolor-de-rodilla-al-correr', 'frio-o-calor-en-una-lesion'],

@@ -64,7 +64,7 @@ El cirujano puede usar parte del tendón rotuliano, de los isquiotibiales o del 
 
 ## ¿Qué criterios se usan para pasar de etapa?
 
-En [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/) no se avanza porque pasó cierta cantidad de semanas, sino porque se cumplen objetivos concretos:
+En [kinesiología](/kinesiologia-mendoza/) no se avanza porque pasó cierta cantidad de semanas, sino porque se cumplen objetivos concretos:
 
 - **Para dejar las muletas:** extensión completa, buen control del cuádriceps y marcha sin cojera.
 - **Para empezar a trotar:** derrame mínimo, movilidad casi completa, fuerza de cuádriceps razonable comparada con el otro lado y capacidad de hacer saltos simples sin dolor.
@@ -113,7 +113,7 @@ Si ya tenés diagnóstico y querés empezar o continuar la rehabilitación en {{
     },
     {
       q: '¿Conviene hacer kinesiología antes de operarse?',
-      a: 'Sí, suele recomendarse. Llegar a la cirugía con la rodilla deshinchada, la extensión completa y el cuádriceps activo facilita las primeras semanas del posoperatorio. Lo trabajamos dentro de la [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/).',
+      a: 'Sí, suele recomendarse. Llegar a la cirugía con la rodilla deshinchada, la extensión completa y el cuádriceps activo facilita las primeras semanas del posoperatorio. Lo trabajamos dentro de la [kinesiología](/kinesiologia-mendoza/).',
     },
     {
       q: '¿Es normal que me duela la parte de adelante de la rodilla durante la rehabilitación?',
@@ -122,7 +122,7 @@ Si ya tenés diagnóstico y querés empezar o continuar la rehabilitación en {{
   ],
 
   related: {
-    kinesiologia: ['postquirurgica', 'deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['neuromodulacion-percutanea-ecoguiada', 'epi-electrolisis-percutanea'],
     lesiones: ['ligamentarias', 'tendinopatia-rotuliana', 'desgarros-musculares'],
     blog: ['volver-a-entrenar-despues-de-una-lesion', 'frio-o-calor-en-una-lesion', 'kinesiologo-o-traumatologo'],

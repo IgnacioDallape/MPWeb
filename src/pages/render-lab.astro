@@ -10,6 +10,16 @@
   const MODELS = import.meta.glob('../scripts/models/*.js');
   const name = new URLSearchParams(location.search).get('scene') || 'epi';
   const canvas = document.getElementById('c');
+  if (name === 'slab') {
+    const { tissueView, POSE } = await import('../scripts/tissue.js');
+    const view = tissueView(canvas);
+    view.renderer.setPixelRatio(2);
+    view.resize(1200, 900);
+    await view.ready();
+    view.render({ ...POSE, ...Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => k !== 'scene').map(([k, v]) => [k, +v])) });
+    window.__labels = view.labels();
+    window.__done = true;
+  } else {
   const { renderer, scene, camera } = studio(canvas);
   renderer.setPixelRatio(1);
   renderer.setSize(1200, 900, false);
@@ -31,5 +41,6 @@
   camera.lookAt(...def.look);
   renderer.render(scene, camera);
   requestAnimationFrame(() => { renderer.render(scene, camera); window.__done = true; });
+  }
 </script>
 </body></html>

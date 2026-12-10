@@ -101,7 +101,7 @@ El **cuádriceps** es el primer músculo que se debilita después de una lesión
 
 ### Vuelta al deporte
 
-La última fase reproduce lo que pide tu deporte: arranques y frenadas, cambios de dirección, saltos y aterrizajes, contacto si jugás rugby o hockey. El alta deportiva se decide con **pruebas de fuerza, saltos y agilidad**, comparando las dos piernas. Así encaramos la vuelta en [kinesiología deportiva](/kinesiologia-mendoza/deportiva/), y el abordaje completo de las torceduras de rodilla y tobillo está en la página de [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) en {{CIUDAD}}.
+La última fase reproduce lo que pide tu deporte: arranques y frenadas, cambios de dirección, saltos y aterrizajes, contacto si jugás rugby o hockey. El alta deportiva se decide con **pruebas de fuerza, saltos y agilidad**, comparando las dos piernas. Así encaramos la vuelta en [kinesiología deportiva](/kinesiologia-mendoza/deportiva/), y el abordaje completo de las torceduras de rodilla y tobillo está en la página de [lesiones ligamentarias](/lesiones/ligamentarias/).
 
 ## Tratamientos ecoguiados en casos persistentes
 
@@ -153,7 +153,7 @@ No todo dolor interno de rodilla es el colateral. Una tendinopatía de la pata d
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['microelectrolisis-percutanea-mep', 'epi-electrolisis-percutanea'],
     lesiones: ['ligamentarias', 'dolor-de-rodilla', 'ligamento-peroneo-astragalino-anterior'],
     blog: ['rehabilitacion-ligamento-cruzado-anterior', 'ecografia-en-fisioterapia', 'volver-a-entrenar-despues-de-una-lesion'],

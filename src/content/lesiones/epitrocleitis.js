@@ -132,7 +132,7 @@ Pedí una valoración médica si sentiste un **chasquido con dolor súbito** en 
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['epicondilitis', 'manguito-rotador'],
     blog: ['epicondilitis-sintomas-y-causas'],

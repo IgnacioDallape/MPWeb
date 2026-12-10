@@ -108,7 +108,7 @@ La **flexión dorsal**, llevar la rodilla hacia adelante con el pie apoyado, sue
 
 ### Propiocepción
 
-La **propiocepción** es la capacidad de percibir la posición del tobillo y reaccionar a tiempo cuando el pie empieza a doblarse. Después de un esguince suele quedar alterada, y es una de las razones por las que el tobillo se vuelve a torcer. Se entrena con equilibrio en una pierna, ojos cerrados, superficies inestables, saltos con aterrizajes controlados y tareas con estímulos imprevistos. Así lo trabajamos en la página de [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/) en {{CIUDAD}}, y la vuelta a la cancha se completa con [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
+La **propiocepción** es la capacidad de percibir la posición del tobillo y reaccionar a tiempo cuando el pie empieza a doblarse. Después de un esguince suele quedar alterada, y es una de las razones por las que el tobillo se vuelve a torcer. Se entrena con equilibrio en una pierna, ojos cerrados, superficies inestables, saltos con aterrizajes controlados y tareas con estímulos imprevistos. Así lo trabajamos en el consultorio, y la vuelta a la cancha se completa con [kinesiología deportiva](/kinesiologia-mendoza/deportiva/).
 
 ## Esguinces que se repiten e inestabilidad crónica
 
@@ -166,7 +166,7 @@ Si el dolor de tobillo no empezó con una torcedura, puede tener otro origen: mi
   ],
 
   related: {
-    kinesiologia: ['esguinces', 'deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['microelectrolisis-percutanea-mep', 'epi-electrolisis-percutanea'],
     lesiones: ['ligamentarias', 'dolor-de-tobillo', 'ligamento-colateral-medial'],
     blog: ['ecografia-en-fisioterapia', 'que-hacer-despues-de-una-lesion', 'volver-a-entrenar-despues-de-una-lesion'],

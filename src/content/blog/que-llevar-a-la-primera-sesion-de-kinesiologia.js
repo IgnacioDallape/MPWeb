@@ -28,7 +28,7 @@ Esta checklist sirve para cualquier consulta de kinesiología, sea por un esguin
 
 - **Estudios previos:** radiografías, ecografías, resonancias o tomografías, con sus informes. Si tenés las imágenes en un CD o en un enlace, llevalos también. Aunque sean de hace tiempo, sirven para comparar.
 - **Orden médica**, si vas a usar obra social o prepaga, y la autorización si tu cobertura la pide. Para dudas sobre este punto, leé la guía sobre [orden médica y obra social para kinesiología](/blog/obra-social-y-orden-medica-kinesiologia/).
-- **Informes de cirugía o del alta**, si te operaron. Para la [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/) las indicaciones del cirujano son clave.
+- **Informes de cirugía o del alta**, si te operaron. Las indicaciones del cirujano son clave.
 - **Lista de medicación:** sobre todo analgésicos, antiinflamatorios, anticoagulantes, corticoides o medicación para la presión o la diabetes.
 - **Antecedentes importantes:** cirugías previas, marcapasos u otros dispositivos implantados, embarazo, alergias.
 
@@ -125,7 +125,7 @@ Si querés conocer los servicios disponibles, mirá [kinesiología en {{CIUDAD}}
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'postquirurgica', 'deportiva', 'esguinces'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['ligamentarias', 'desgarros-musculares', 'dolor-cronico-musculoesqueletico'],
     blog: ['primera-sesion-fisioterapia-invasiva', 'obra-social-y-orden-medica-kinesiologia', 'kinesiologo-o-traumatologo'],

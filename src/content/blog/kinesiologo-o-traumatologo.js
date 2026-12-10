@@ -73,7 +73,7 @@ La tabla es orientativa. Ante la duda, una consulta inicial con cualquiera de lo
 | Rodilla que se hinchó en minutos tras un giro jugando al fútbol | Traumatólogo | Puede haber lesión de ligamento o menisco |
 | Dolor de espalda con fiebre | Médico | Hay que descartar causas no mecánicas |
 | Dolor en el talón al levantarte | Kinesiólogo | Cuadro típico de [fascitis plantar](/lesiones/fascitis-plantar/) |
-| Rehabilitación después de una cirugía | Kinesiólogo, con indicaciones del cirujano | Ver [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/) |
+| Rehabilitación después de una cirugía | Kinesiólogo, con indicaciones del cirujano | Ver [kinesiología](/kinesiologia-mendoza/) |
 
 ## ¿Cómo trabajan juntos?
 
@@ -125,12 +125,12 @@ Depende de cómo vayas a pagar la atención. De forma particular podés consulta
     },
     {
       q: '¿Para un esguince de tobillo voy al médico o al kinesiólogo?',
-      a: 'Si podés apoyar y dar algunos pasos, podés empezar por una evaluación de kinesiología. Si no podés apoyar, hay deformidad o dolor muy localizado en el hueso, consultá antes con un médico. Más información en [kinesiología para esguinces](/kinesiologia-mendoza/esguinces/).',
+      a: 'Si podés apoyar y dar algunos pasos, podés empezar por una evaluación de kinesiología. Si no podés apoyar, hay deformidad o dolor muy localizado en el hueso, consultá antes con un médico. Más información en [lesiones ligamentarias](/lesiones/ligamentarias/).',
     },
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'deportiva', 'postquirurgica', 'esguinces'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['manguito-rotador', 'fascitis-plantar', 'ligamentarias'],
     blog: ['obra-social-y-orden-medica-kinesiologia', 'ecografia-en-fisioterapia', 'cuando-se-recomienda-fisioterapia-invasiva'],

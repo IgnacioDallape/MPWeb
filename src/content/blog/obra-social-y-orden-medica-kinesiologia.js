@@ -86,7 +86,7 @@ No hay una opción mejor que otra: depende de tu caso, de tu cobertura y de tus 
 
 ## ¿Qué pasa si se terminan las sesiones que cubre la obra social?
 
-Es una situación frecuente en rehabilitaciones largas, como una [kinesiología postquirúrgica](/kinesiologia-mendoza/postquirurgica/) o una tendinopatía que necesita meses de trabajo. Las opciones habituales son:
+Es una situación frecuente en rehabilitaciones largas, como la recuperación de una cirugía o una tendinopatía que necesita meses de trabajo. Las opciones habituales son:
 
 - Pedir al médico una **nueva orden** y consultar si la cobertura autoriza sesiones adicionales.
 - Continuar de forma **particular**.
@@ -142,7 +142,7 @@ La orden indica el motivo de consulta, pero el plan se arma a partir de la evalu
   ],
 
   related: {
-    kinesiologia: ['traumatologica', 'postquirurgica', 'deportiva'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'puncion-seca-ecoguiada'],
     lesiones: ['ligamentarias', 'dolor-cronico-musculoesqueletico'],
     blog: ['kinesiologo-o-traumatologo', 'que-llevar-a-la-primera-sesion-de-kinesiologia'],

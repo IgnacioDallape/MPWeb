@@ -1,5 +1,5 @@
-// Corte de tejido 3D en vivo (sección Descripción): gira solo, se puede arrastrar
-// y las capas se separan a medida que la sección recorre la pantalla.
+// Corte longitudinal de tejido en vivo (sección Descripción): se puede girar con el dedo o el mouse
+// y la aguja avanza, pegada a la sonda, hasta la lesión a medida que la sección entra en pantalla.
 const box = document.getElementById('slab');
 const canvas = document.getElementById('slab-canvas');
 
@@ -11,46 +11,32 @@ async function start() {
     return;
   }
   canvas.dataset.ready = '1';
-  const [{ studio, tissueSlab }] = await Promise.all([import('./lab3d.js')]);
-  const { renderer, scene, camera, THREE } = studio(canvas);
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
-  const slab = tissueSlab();
-  const pivot = new THREE.Group();
-  pivot.add(slab.root);
-  slab.root.position.y = 0.9;
-  scene.add(pivot);
-  camera.fov = 30;
-  camera.position.set(0, 2.2, 13.5);
-  camera.lookAt(0, -0.2, 0);
-
-  const resize = () => {
-    const w = canvas.clientWidth;
-    const h = canvas.clientHeight;
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h;
-    camera.updateProjectionMatrix();
-  };
+  const { tissueView, POSE } = await import('./tissue.js');
+  const view = tissueView(canvas);
+  view.renderer.setPixelRatio(2);
+  const resize = () => canvas.clientWidth && view.resize(canvas.clientWidth, canvas.clientHeight);
   new ResizeObserver(resize).observe(canvas);
   resize();
+  await view.ready();
 
-  // Arrastre para girar
-  let rotY = -0.62;
-  let rotX = 0.42;
-  let velY = 0;
+  let yaw = 0;
+  let pitch = POSE.pitch;
+  let vel = 0;
   let dragging = false;
+  let touched = false;
   let lx = 0;
   let ly = 0;
   box.addEventListener('pointerdown', (e) => {
-    dragging = true;
+    dragging = touched = true;
     lx = e.clientX;
     ly = e.clientY;
     box.setPointerCapture(e.pointerId);
   });
   box.addEventListener('pointermove', (e) => {
     if (!dragging) return;
-    velY = (e.clientX - lx) * 0.008;
-    rotY += velY;
-    rotX = Math.max(0.05, Math.min(0.9, rotX + (e.clientY - ly) * 0.004));
+    vel = (e.clientX - lx) * 0.006;
+    yaw += vel;
+    if (e.pointerType === 'mouse') pitch += (e.clientY - ly) * 0.003;
     lx = e.clientX;
     ly = e.clientY;
   });
@@ -59,23 +45,32 @@ async function start() {
   box.addEventListener('pointercancel', end);
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const clock = new THREE.Clock();
+  const lines = [...box.querySelectorAll('[data-slab-line]')];
+  const dots = [...box.querySelectorAll('[data-slab-dot]')];
+  const t0 = performance.now();
+  let sway = reduced ? 0 : 0.1;
+  let ins = 1;
   let running = true;
-  let explode = 0;
   const frame = () => {
-    const t = clock.getElapsedTime();
+    const t = (performance.now() - t0) / 1000;
     if (!dragging) {
-      velY *= 0.94;
-      rotY += velY + (reduced ? 0.0012 : 0.0028);
+      vel *= 0.93;
+      yaw += vel;
     }
-    pivot.rotation.set(rotX, rotY, 0);
-    // Separación de capas según la posición de la sección en pantalla
+    // El corte siempre queda a la vista: se puede girar, pero no dar vuelta
+    yaw = Math.max(-0.5, Math.min(0.95, yaw));
+    pitch = Math.max(0.1, Math.min(0.45, pitch));
+    if (touched) sway *= 0.95;
     const r = box.getBoundingClientRect();
-    const target = Math.min(1, Math.max(0, 1 - (r.top + r.height * 0.5) / innerHeight)) * 1.6 - 0.3;
-    explode += (Math.min(1, Math.max(0, target)) - explode) * 0.08;
-    slab.layers.forEach((g) => (g.position.y = g.userData.baseY - (g.userData.index - 1.5) * 0.55 * explode));
-    slab.tipGlow.scale.setScalar(0.55 + Math.sin(t * 4) * 0.08);
-    renderer.render(scene, camera);
+    const goal = reduced ? 1 : Math.min(1, Math.max(0, (innerHeight * 0.8 - r.top) / (innerHeight * 0.5)));
+    ins += (goal - ins) * 0.08;
+    view.render({ yaw: POSE.yaw + yaw + Math.sin(t * 0.45) * sway, pitch, ins: ins * ins * (3 - 2 * ins), t: reduced ? 0 : t });
+    view.labels().forEach(([x, y], i) => {
+      lines[i]?.setAttribute('x1', x * 100);
+      lines[i]?.setAttribute('y1', y * 75);
+      dots[i]?.setAttribute('cx', x * 100);
+      dots[i]?.setAttribute('cy', y * 75);
+    });
     if (running) requestAnimationFrame(frame);
   };
   new IntersectionObserver(([e]) => {

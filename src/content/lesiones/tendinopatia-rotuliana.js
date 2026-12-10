@@ -133,7 +133,7 @@ Pedí una valoración médica si la rodilla se hincha de forma marcada, si se bl
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['epi-electrolisis-percutanea', 'neuromodulacion-percutanea-ecoguiada'],
     lesiones: ['tendinopatia-aquiles', 'ligamentarias'],
     blog: ['epi-para-tendinopatias', 'tendinopatia-rotuliana-causas-y-rehabilitacion'],

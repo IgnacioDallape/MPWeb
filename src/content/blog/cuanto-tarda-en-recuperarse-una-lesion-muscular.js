@@ -124,7 +124,7 @@ En esos casos, la evaluación médica orienta si hacen falta otros estudios. Des
   ],
 
   related: {
-    kinesiologia: ['deportiva', 'traumatologica'],
+    kinesiologia: ['deportiva'],
     tratamientos: ['puncion-seca-ecoguiada', 'epi-electrolisis-percutanea'],
     lesiones: ['desgarros-musculares', 'contractura-muscular', 'fibrosis-muscular'],
     blog: ['contractura-o-desgarro', 'volver-a-entrenar-despues-de-una-lesion', 'que-hacer-despues-de-una-lesion', 'que-ayuda-a-recuperarse-de-una-lesion'],
